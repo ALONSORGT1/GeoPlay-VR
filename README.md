@@ -41,7 +41,7 @@ En la rama `practica-3-3`, el aula registra cada intento en MySQL/RDS a través 
 - Con **20/20 confirmados** se llama a `PUT /finalizar`. **Reiniciar** queda bloqueado mientras haya pendientes; si el intento sigue activo, hace `PUT /cancelar`. Al cerrar la pestaña se cancela en modo *best effort* (`keepalive`).
 - Si el servidor responde 401, 403 o 404, se avisa de que **la sesión se perdió**, se pausa la partida y se pide Reiniciar.
 
-`js/config.js` → `API_CONFIG`. En `localhost`/`127.0.0.1` se usa `http://127.0.0.1:8000/api`. En otro host se usa `https://PROYECTO.vercel.app/api`, que debes **sustituir**. `?api=prod` fuerza producción y `?api=off` juega sin servidor.
+`js/config.js` → `API_CONFIG`. En `localhost`/`127.0.0.1` se usa `http://127.0.0.1:8000/api`. En otro host (GitHub Pages) se usa `https://vr-proxy-jet.vercel.app/api`. `?api=prod` fuerza producción y `?api=off` juega sin servidor.
 
 ### Pruebas 3.3
 - Cola de sincronización (Node ≥ 18):

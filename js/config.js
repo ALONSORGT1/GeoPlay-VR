@@ -7,8 +7,8 @@ export const CATEGORIES = [
 ];
 export const codigoPieza = (category, n) => `${category.prefijo}-${String(n).padStart(2, '0')}`;
 
-// API del backend (sin secretos). >>> SUSTITUYE PROYECTO por tu proyecto de Vercel antes de publicar <<<
-const API_PRODUCCION = 'https://PROYECTO.vercel.app/api';
+// API del backend (sin secretos): proxy Vercel → https://geoplay.duckdns.org (EC2/Nginx).
+const API_PRODUCCION = 'https://vr-proxy-jet.vercel.app/api';
 const API_LOCAL = 'http://127.0.0.1:8000/api'; // Live Server / serve.py en esta PC
 const esLocal = typeof location !== 'undefined' && ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname);
 const params = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
